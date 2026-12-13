@@ -1,0 +1,6 @@
+beyin tümörlerinin tedavisindeki en büyük güçlüklerden biri tümörü çıkarmak için yapılan ameliyattan sonra çıkarılamadan kalan kanserli hücrelerin tümörün yeniden oluşmasına neden olabilmesi 
+özellikle hızla büyüyen ve çevresindeki beyin dokusuna yayılan glioblastoma adlı beyin tümörü türünde bu durum önemli bir sorun
+ameliyatın ardından radyoterapi ve kemoterapi uygulansa da kanbeyin bariyeri ilaçların beyin dokusuna ulaşmasını sınırlandırabiliyor 
+ayrıca doğrudan beyne verilen ilaçlar da çevredeki dokulara yeterince yayılamayabiliyor
+massachusetts teknoloji enstitüsünde mit görev yapan türk bilim insanı doç dr canan dağdeviren ve ekibi bu sorunlara çözüm bulmak amacıyla ultrason destekli yeni bir cihaz geliştirdi
+araştırmanın sonuçları device dergisinde yayınlandı
