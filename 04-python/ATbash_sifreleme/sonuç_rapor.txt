@@ -1,0 +1,8 @@
+ATBASH ŞİFRELME İŞLEM RAPORU
+İşlem türü: atbash şifreleme ve deşifreleme
+Giriş dosyası: metin.txt
+Şifrelenmiş metin dosyası: sifreli_metin.txt
+Çıkış dosyası: tekrar_metin.txt
+Metni okuyup şifrelme süresi:0.02819347381591797
+Şifreli metni deşifre edip okuma süresi:0.0009107589721679688
+Deşifre edilen metni oluşturup yazma süresi:0.0003299713134765625
